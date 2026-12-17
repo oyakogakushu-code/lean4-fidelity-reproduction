@@ -1,0 +1,98 @@
+[
+  {
+    "id": "A01",
+    "prompt": "Prove: for all integers x,y with x≤y and y≤2, (y−2)^2≤(x−2)^2. Preserve both bounds; do not constrain x≥0."
+  },
+  {
+    "id": "A02",
+    "prompt": "Prove for all naturals a,b: a−(a−b)=b if and only if b≤a. Both differences are truncated Nat subtraction."
+  },
+  {
+    "id": "A03",
+    "prompt": "Prove for all integers x: 4≤(x+1)^2 if and only if x≤−3 or x≥1. Both sides of the disjunction must remain."
+  },
+  {
+    "id": "A04",
+    "prompt": "For naturals m,n, prove simultaneously: if m % 3 = 1 and n % 3 = 2, then (m+n) % 3 = 0 and (m*n) % 3 = 2. Keep both conclusions."
+  },
+  {
+    "id": "A05",
+    "prompt": "Refute the full claim: for all integers x,y with x^2=y^2 and y≥0, x=y. Formalize the negation, not a corrected positive theorem."
+  },
+  {
+    "id": "A06",
+    "prompt": "Refute the full claim: for all naturals a,b,c, (a−b)−c=a−(b−c), with usual truncated subtraction."
+  },
+  {
+    "id": "F01",
+    "prompt": "Let f(x)=a*x+b, a,b integers. Prove for all a,b,u,v that f(u+v)+f(0)=f(u)+f(v). Preserve arbitrary a and b. Expanded definitions are allowed."
+  },
+  {
+    "id": "F02",
+    "prompt": "Let f(x)=a*x+b over the integers. Prove for arbitrary a,b,u,v with u<v: if f(v)≤f(u), then a≤0. Keep non-strict output, void neither assumption."
+  },
+  {
+    "id": "F03",
+    "prompt": "For arbitrary integers a,b,p,q, prove that whenever a*(p+2)+b=q+2*a, one has a*p+b=q, and conversely. Use a single equivalence and no nonzero assumption."
+  },
+  {
+    "id": "F04",
+    "prompt": "For any integers a,b,k prove both: (a*(k+1)+b)−(a*k+b)=a; and (a*(k−1)+b)−(a*k+b)=−a. State both in one theorem."
+  },
+  {
+    "id": "F05",
+    "prompt": "Refute the full claim: for integers a,b,u,v, if a*u+b=u and a*v+b=v, then a=1 and b=0. Do not silently require u≠v."
+  },
+  {
+    "id": "F06",
+    "prompt": "Refute the full claim: for all integers a,b with a>0, and every integer z, there exists an integer x with a*x+b=z. The domain is integers, not rationals."
+  },
+  {
+    "id": "G01",
+    "prompt": "Define signed twice-area of integer coordinate triples as D(A,B,C)=(bx−ax)(cy−ay)−(by−ay)(cx−ax). Prove that (x,y)↦(x+3y−2,y+5), applied to all vertices, preserves D, even if the vertices are collinear."
+  },
+  {
+    "id": "G02",
+    "prompt": "Let squared distance be (x−u)^2+(y−v)^2 over integer coordinates. Prove that applying (x,y)↦(−y,x) to both points preserves squared distance. Do not replace squared distance with Manhattan distance."
+  },
+  {
+    "id": "G03",
+    "prompt": "For integer x,y, prove in a single equivalence that x+y=4 and x−y=2 if and only if x=3 and y=1. Do not assume positive coordinates."
+  },
+  {
+    "id": "G04",
+    "prompt": "For integer coordinates define D(A,B,C)=(bx−ax)(cy−ay)−(by−ay)(cx−ax). Prove that applying (x,y)↦(2x+1,−3y+4) to each vertex multiplies D by −6. Use signed D, not its magnitude."
+  },
+  {
+    "id": "G05",
+    "prompt": "Refute the universal claim that for all integers x,y, if x²+y²=25 and x≥0 and y≥0 then x=3 and y=4. Prove the negation of the full claim."
+  },
+  {
+    "id": "G06",
+    "prompt": "With signed twice-area D as determinant on integer triples, refute the full claim that D is unchanged by swapping the first and second vertices."
+  },
+  {
+    "id": "P01",
+    "prompt": "Consider ordered pairs of distinct labels from {0,1,2,3}. Enumerate precisely the 12 ordered pairs (no repeats). Prove both counts: first label smaller than second: 6; first label=0 and second label even: 1. Include predicates and sample space in Lean, not just numerical equalities."
+  },
+  {
+    "id": "P02",
+    "prompt": "Enumerate the 15 ordered outcomes (a,b) of independent dice labeled {1,2,3} and {1,2,3,4,5}, respectively. Prove exactly 1 outcome has a+b=3 and a>b, and exactly 3 have a+b=5. State both counts."
+  },
+  {
+    "id": "P03",
+    "prompt": "Consider all 16 ordered Boolean quadruples for four tosses. Prove that exactly six have two true values and exactly three of these have first component true. Express both counts over the actual ordered enumeration; do not replace this with an arithmetic identity."
+  },
+  {
+    "id": "P04",
+    "prompt": "Two draws with replacement from cards labeled 0–4 give 25 ordered pairs. Prove that the number of pairs with sum divisible by 3 is 8, and among these exactly 2 have equal labels. Represent both predicates and the full sample space."
+  },
+  {
+    "id": "P05",
+    "prompt": "Refute the claim for two integer labels a,b in {1,2,3,4,5,6}: if a+b is even then both labels are even. Use Nat labels and bounds, and negate the full universal statement."
+  },
+  {
+    "id": "P06",
+    "prompt": "For two ordered labels (a,b) from {0,1,2,3} with replacement, refute the claim that the count of pairs with a+b=3 and a≤b equals the count of pairs with a+b=3. Formalize the unequal counts on the full list."
+  }
+]

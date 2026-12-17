@@ -1,0 +1,12 @@
+--- a/gen_62/A03.lean
++++ b/gen_62/A03.lean
+@@ -6,7 +6,8 @@
+     by_cases a : x ≤ -3
+     · exact Or.inl a
+     · right
+-      by_contra b
++      apply Classical.byContradiction
++      intro b
+       have : x = -2 ∨ x = -1 ∨ x = 0 := by omega
+       grind
+   · intro h
